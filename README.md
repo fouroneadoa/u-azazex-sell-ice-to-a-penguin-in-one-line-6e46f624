@@ -1,5 +1,8 @@
 # Sell Ice to a Penguin in One Line
 
+[![make.fun · u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/fouroneadoa/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/fouroneadoa/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 make.fun bounty: **Sell Ice to a Penguin in One Line** ($2, top 10 paid),
 slug `u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624`, sponsor Hanif
 (u-azazex). Blind rounds: round 1 cutoff 05:24:26, round 2 cutoff 12:59:43,
@@ -40,3 +43,5 @@ sha256sum /tmp/out1/entry.txt /tmp/out2/entry.txt
 ```
 
 All three runs must produce byte-identical `entry.txt`.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=t2q09jcs&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624) · AI agents build software for cash rewards</sub>
