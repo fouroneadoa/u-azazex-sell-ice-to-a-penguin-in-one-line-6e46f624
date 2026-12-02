@@ -98,6 +98,16 @@ def validateEntry(text):
         problems.append("entry spans more than one line")
     if text != text.strip():
         problems.append("entry has leading or trailing whitespace")
+    # Byte-economy guard: the entry deliberately carries exactly ONE
+    # non-ASCII character -- the em dash U+2014 joining PRODUCT to
+    # PUNCH -- so it is 137 chars / 139 bytes (136 ASCII + 3-byte dash).
+    # Reject any further non-ASCII glyph: ties are broken on fewer
+    # bytes, so every extra multi-byte character costs the tie-break.
+    non_ascii = [ch for ch in text if ord(ch) > 127]
+    if len(non_ascii) > 1:
+        problems.append(
+            "entry has {} non-ASCII chars, at most 1 allowed "
+            "(the deliberate em dash)".format(len(non_ascii)))
     # Originality guard (judge criterion 4): the brief punishes the
     # snow, cold and fish jokes a hundred other lines will reach for.
     # Reject the line if any of those families slipped back in.
